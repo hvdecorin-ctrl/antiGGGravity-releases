@@ -1,6 +1,6 @@
 {
-  "version": "2.2.40",
-  "url": "https://github.com/hvdecorin-ctrl/antiGGGravity-releases/releases/download/v2.2.40/antiGGGravity_Installer_AllVersions.zip",
-  "sha256": "5900d961f6eb3b7982311052abda8ffa8f13e40e3eddfc69adaff27c25bc771c",
+  "version": "2.2.41",
+  "url": "https://github.com/hvdecorin-ctrl/antiGGGravity-releases/releases/download/v2.2.41/antiGGGravity_Installer_AllVersions.zip",
+  "sha256": "9c6b30e5dec93b066d7a258753e45932fa73084ecbd8f6f2395d4f4e86c85c89",
   "notes": "Performance improvements and new features."
 }
