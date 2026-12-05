@@ -78,7 +78,7 @@ With **160+ specialized commands** across 8 ribbon panels, this toolkit bridges 
 
 | Command | Description | Key Features |
 |:---|:---|:---|
-| **Family Manager** | Selective family manager and transfer tool. | Transfer views, sheets, templates and system families between open Revit projects. |
+| **Family Manager** | Selective family manager and transfer tool. | • Transfer views, sheets, templates and system families between open Revit projects.<br>• Family Editor tab: right-click types to Isolate or Highlight their elements in the active view (Highlight colours them and dims everything else, like the Highlight tool); Reset restores the view. |
 | **Drawing Manager ▸ Sheet Maker** | Batch sheet creation and management. | Multi-sheet generation from templates or lists, rename/renumber existing sheets. |
 | **Drawing Manager ▸ Renumber Sheets** | Prefix-based sheet renumbering. | Replace prefix series (e.g. S2- → S5-) across the project or selected sheets. |
 | **Drawing Manager ▸ Drawing Register** | Export sheets to an Excel drawing register and record issues against revisions. | • Exports the selected sheets (number, name and series) to an Excel drawing register built from a template.<br>• {'"Drawing Register tab': 'tick sheets, filter by sheet list or search, then set the project title, reference and output folder."'}<br>• {'"Issue tab': 'pick a Revit revision and the sheets to issue, and write them to an Issue tab (Issue 1 to Issue 10) of the register."'}<br>• Create Drawing Register builds a new Excel file; Update Drawing Register merges the selected sheets into an existing one. |
