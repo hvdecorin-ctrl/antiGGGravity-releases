@@ -1,2 +1,4 @@
 # Installer zip is distributed via GitHub Releases, not committed (exceeds 100 MB limit)
+# EXCEPTION: the single frozen legacy-bridge zip below is tracked in Git LFS (see .gitattributes).
 *.zip
+!antiGGGravity_Installer_AllVersions.zip

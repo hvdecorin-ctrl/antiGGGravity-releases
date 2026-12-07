@@ -1,0 +1,3 @@
+# LEGACY BRIDGE ONLY: clients 2.2.19-2.2.39 download this exact path from the Git LFS media endpoint.
+# One frozen object (2.2.42). Never replace, rename or delete it.
+antiGGGravity_Installer_AllVersions.zip filter=lfs diff=lfs merge=lfs -text
