@@ -3,7 +3,7 @@
 
 > **The definitive command guide and functional documentation for the antiGGGravity BIM Toolkit.**
 > Compatible with Revit 2022, 2023, 2024, 2025, 2026, and 2027.
-> *Guide version: 2.2.37*
+> *Guide version: 2.2.45*
 
 ---
 
