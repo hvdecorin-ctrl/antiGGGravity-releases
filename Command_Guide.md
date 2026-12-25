@@ -22,9 +22,9 @@
 ---
 
 ## 🚀 Introduction
-**antiGGGravity** is a high-performance productivity suite designed by structural engineers for the AEC industry. It automates the "low-value" repetitive tasks that consume up to 40% of a BIM professional's day, allowing you to focus on engineering and design.
+**antiGGGravity** is a high-performance productivity suite designed by structural engineers for the AEC industry. It automates the repetitive, low-value tasks in a Revit workflow, allowing you to focus on engineering and design.
 
-With **160+ specialized commands** across 8 ribbon panels, this toolkit bridges the gap between Revit's native functionality and the speed required for large-scale commercial project delivery.
+With **170 specialized commands** across 8 ribbon panels, this toolkit bridges the gap between Revit's native functionality and the speed required for large-scale commercial project delivery.
 
 ---
 
